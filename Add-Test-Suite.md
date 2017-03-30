@@ -32,3 +32,13 @@ It extracts the meaningful part of the test output and converts it to "key: valu
 $ lkp split-job jobs/${test_suite}.yaml
 $ lkp run ${one_of_the_splitted_job}.yaml
 ```
+# Summary
+Currently, below changes are needed to add a test suite
+```bash
+pack/${test_suite}
+distro/depends/${test_suite}-dev
+distro/depends/${test_suite}
+jobs/${test_suite}
+tests/${test_suite}
+stats/${test_suite}
+```
