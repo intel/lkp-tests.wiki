@@ -1,7 +1,10 @@
 Welcome to the lkp-tests wiki!
 
-### Homepage
+# Developer Guide
+* [[ Coding Standard ]]
+
+# Homepage
 https://01.org/lkp
 
-### Contact us
+# Contact us
 lkp@lists.01.org
