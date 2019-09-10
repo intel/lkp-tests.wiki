@@ -1,5 +1,8 @@
 Welcome to the lkp-tests wiki!
 
+# User Guide
+* [[ Repo Spec ]]
+
 # Developer Guide
 * [[ Coding Standard ]]
 
