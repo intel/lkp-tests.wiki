@@ -1,6 +1,6 @@
 | Key | Description | Example |
 | ----------- | ----------- | ----------- |
-| blacklist_branch | ignore these branches matching the pattern in build test | `.*experiment.*` |
+| blacklist_branch | ignore these branches matching the pattern in build test, and we blacklist some branch names by default: ".*experimental.*"  ".*dont-build" | `.*wip.*` |
 | blacklist_randconfig | not test random configs for those matching the patterns | |
 | build_success_mail_cc | cc list for build result report | |
 | fetch_tags | need to fetch tags or not | true or false |
