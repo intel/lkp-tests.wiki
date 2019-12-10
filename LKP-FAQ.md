@@ -1,10 +1,10 @@
 # Contents
 - [General Questions](#general-questions)
-  - [How to request testing a new kernel tree on LKP?](#how-to-request-testing-a-new-kernel-tree-on-lkp)
-  - [Is there a way not to trigger kbuild tests on a specific branch?](#is-there-a-way-not-to-trigger-kbuild-tests-on-a-specific-branch) 
+  - [How to request testing a new kernel tree on LKP](#how-to-request-testing-a-new-kernel-tree-on-lkp)
+  - [Is there a way not to trigger kbuild tests on a specific branch](#is-there-a-way-not-to-trigger-kbuild-tests-on-a-specific-branch) 
 
 # General Questions
-## How to request testing a new kernel tree on LKP?
+## How to request testing a new kernel tree on LKP
 LKP monitors and tests various kernel trees, if you want lkp to test your kernel tree, please send a request to lkp@intel.com or create a pull request on this repo. The configurations are managed at [repo/linux](https://github.com/intel/lkp-tests/tree/master/repo/linux), and the introduce is at [Repo Spec](https://github.com/intel/lkp-tests/wiki/Repo-Spec).
 
 ## Is there a way not to trigger kbuild tests on a specific branch
