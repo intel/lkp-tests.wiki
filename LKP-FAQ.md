@@ -1,6 +1,6 @@
 # Contents
 - [General Questions](#general-questions)
-  - [How to request testing a new kernel tree on LKP?](#how-to-request-testing-a-new-kernel-tree-on-LKP)
+  - [How to request testing a new kernel tree on LKP?](#how-to-request-testing-a-new-kernel-tree-on-lkp)
   - [Is there a way not to trigger kbuild tests on a specific branch?](#is-there-a-way-not-to-trigger-kbuild-tests-on-a-specific-branch) 
 
 # General Questions
