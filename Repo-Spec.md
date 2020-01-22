@@ -2,9 +2,9 @@
 | ----------- | ----------- | ----------- |
 | blacklist_branch | ignore these branches matching the pattern in build test, and we blacklist some branch names by default: ".*experimental.*"  ".*dont-build" | `.*wip.*` |
 | blacklist_randconfig | not test random configs for those matching the patterns | |
-| build_success_mail_cc | cc list for build result report | |
+| mail_cc | add to CC list for test report, such as build and bisected result | |
+| mail_to | overwrite default TO list to receive test report | |
 | fetch_tags | need to fetch tags or not | true or false |
-| mail_cc | cc list for bisected report | |
 | notify_build_success_branch | we will send build result report for the branches matching the pattern to show build success or regression | `.*` |
 | owner | repo owner || Linus Torvalds <torvalds@linux-foundation.org> |
 | subsystems | extra information regarding related subsystems | |
