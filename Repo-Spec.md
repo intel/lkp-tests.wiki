@@ -12,3 +12,4 @@
 | upstream | is this upstream | true or false |
 | url | the url of repo to be fetched | https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git |
 | whitelist_branch | explicitly enable building for the branches matching the pattern, these branches in white list will ignore blacklist. | `.*for-0day` |
+| private_report_branch | only send kbuild reports to the mail_to address for private branches | `.*` |
