@@ -5,9 +5,7 @@ There are 2 ways to run kunit tests.
 
 ## Build-in kunit test module
 1. enable kunit kconfigs && rebuild kernel
-```
-liuyd@lkp-boy:~/lkp-tests$ vim lib/tests/kernel-selftests.sh 
-liuyd@lkp-boy:~/lkp-tests$ cat include/kunit 
+```~/lkp-tests$ cat include/kunit 
 need_kconfig:
 - CONFIG_EXT4_KUNIT_TESTS=m
 - CONFIG_KUNIT=y
@@ -18,12 +16,11 @@ need_kconfig:
 ```
 2. modprobe kunit module
 ```
-root@vm-snb-195 /lib/modules/5.6.0# modprobe kunit-test
-root@vm-snb-195 /lib/modules/5.6.0# modprobe kunit-example-test
+/lib/modules/5.6.0# modprobe kunit-test
+/lib/modules/5.6.0# modprobe kunit-example-test
 ```
 3. check output in dmesg
 ```
-root@vm-snb-195 ~/linus# dmesg
 [ 4503.662787] 	# Subtest: kunit-try-catch-test
 [ 4503.663698] 	1..2
 [ 4503.664496] 	ok 1 - kunit_test_try_catch_successful_try_no_catch
@@ -50,12 +47,12 @@ root@vm-snb-195 ~/linus# dmesg
 If you can't install python 3.7 by package managers directly, please add below file and run 
 `lkp install kunit.yaml`.
 ```
-liuyd@lkp-boy:~/lkp-tests$ cat distro/depends/kunit-dev 
+~/lkp-tests$ cat distro/depends/kunit-dev 
 libffi-dev
 zlib1g-dev
 liblz-dev
 
-liuyd@lkp-boy:~/lkp-tests$ cat pkg/kunit/PKGBUILD 
+~/lkp-tests$ cat pkg/kunit/PKGBUILD 
 pkgname=kunit
 pkgver=3.7.6
 pkgrel=1
@@ -82,7 +79,7 @@ package() {
 2. Clone linux project and ensure your current env could build kernel
 Some dependent packages.
 ```
-liuyd@lkp-boy:~/lkp-tests$ cat distro/depends/kunit
+~/lkp-tests$ cat distro/depends/kunit
 git
 gcc
 bison
