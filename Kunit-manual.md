@@ -17,10 +17,12 @@ need_kconfig:
 - CONFIG_SYSCTL_KUNIT_TEST=m
 ```
 2. modprobe kunit module
-3. check output in dmesg
 ```
 root@vm-snb-195 /lib/modules/5.6.0# modprobe kunit-test
 root@vm-snb-195 /lib/modules/5.6.0# modprobe kunit-example-test
+```
+3. check output in dmesg
+```
 root@vm-snb-195 ~/linus# dmesg
 [ 4503.662787] 	# Subtest: kunit-try-catch-test
 [ 4503.663698] 	1..2
@@ -45,7 +47,7 @@ root@vm-snb-195 ~/linus# dmesg
 
 ## Use kunit.py
 1. Need install python3 (>= 3.6)
-If your env can't install python 3.7 by packages directly, please add below file and run 
+If you can't install python 3.7 by package managers directly, please add below file and run 
 `lkp install kunit.yaml`.
 ```
 liuyd@lkp-boy:~/lkp-tests$ cat distro/depends/kunit-dev 
@@ -164,4 +166,4 @@ Cheers,
 -- David
 ```
 
-Try to add option "--raw_output" to ouput kunit running details. That is really helpful to debug.
+Try to add option "--raw_output" to ouput details of running progress.
