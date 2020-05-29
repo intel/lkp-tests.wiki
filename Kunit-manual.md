@@ -44,6 +44,7 @@ need_kconfig:
 
 ## Use kunit.py
 1. Need install python3 (>= 3.6)
+
 If you can't install python 3.7 by package managers directly, please add below file and run 
 `lkp install kunit.yaml`.
 ```
@@ -77,6 +78,7 @@ package() {
 }
 ```
 2. Clone linux project and ensure your current env could build kernel
+
 Some dependent packages.
 ```
 ~/lkp-tests$ cat distro/depends/kunit
