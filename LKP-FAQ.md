@@ -12,6 +12,9 @@ LKP monitors and tests various kernel trees, if you want lkp to test your kernel
 LKP maintains the configurations for each [Repo](https://github.com/intel/lkp-tests/tree/master/repo/linux), there's a item named "blacklist_branch" which defines the blacklisted branches, and details can be found in [Repo Spec](https://github.com/intel/lkp-tests/wiki/Repo-Spec), besides, if you want to disable a branch quickly, please use the following naming conventions when pushing branches: `".*experimental.*"` or `".*dont-build"`.
 
 ## How is one meant to act on W=1 reports like [-Wmissing-prototypes]
+Thanks [Nick Desaulnier](https://github.com/nickdesaulniers) for providing
+the explanation.
+
 `make W=1` enabled -Wmissing-prototypes via scripts/Makfile.extrawarn.
 
 Both GCC and Clang will warn for -Wmissing-prototypes when you define
