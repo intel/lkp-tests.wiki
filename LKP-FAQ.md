@@ -9,7 +9,7 @@
 LKP monitors and tests various kernel trees, if you want lkp to test your kernel tree, please send a request to lkp@intel.com or create a pull request on this repo. The configurations are managed at [repo/linux](https://github.com/intel/lkp-tests/tree/master/repo/linux), and the introduce is at [Repo Spec](https://github.com/intel/lkp-tests/wiki/Repo-Spec).
 
 ## Is there a way not to trigger kbuild tests on a specific branch
-LKP maintains the configurations for each [Repo](https://github.com/intel/lkp-tests/tree/master/repo/linux), there's a item named "blacklist_branch" which defines the blacklisted branches, and details can be found in [Repo Spec](https://github.com/intel/lkp-tests/wiki/Repo-Spec), besides, if you want to disable a branch quickly, please use the following naming conventions when pushing branches: `".*experimental.*"` or `".*dont-build"`.
+LKP maintains the configurations for each [Repo](https://github.com/intel/lkp-tests/tree/master/repo/linux), there's a item named "branch_denylist" which defines the branches to be denied for testing, and details can be found in [Repo Spec](https://github.com/intel/lkp-tests/wiki/Repo-Spec), besides, if you want to disable a branch quickly, please use the following naming conventions when pushing branches: `".*experimental.*"` or `".*dont-build"`.
 
 ## How is one meant to act on W=1 reports like [-Wmissing-prototypes]
 Thanks [Nick Desaulnier](https://github.com/nickdesaulniers) for providing
