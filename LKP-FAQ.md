@@ -32,3 +32,5 @@ See: https://godbolt.org/z/aYrYfS
 Functions with external linkage should have a forward declaration, or
 be marked static if in a .c file, or be marked static inline if in a
 header file.
+
+## See Also: https://github.com/intel/lkp-tests/doc/faq.md
