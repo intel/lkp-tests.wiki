@@ -24,4 +24,4 @@ Repo name is a simplified form of repo's url, and it should comply with below ru
 
 > user-work
 
-The finally format of repo name is 'user-work'
+The final format of repo name is 'user-work'
