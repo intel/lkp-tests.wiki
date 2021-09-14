@@ -4,6 +4,7 @@ Welcome to the lkp-tests wiki!
 * [[ Repo Spec ]]
 * [[ LKP FAQ ]]
 * [[ Kunit manual ]]
+* [[ Repo Naming Convention ]]
 
 # Developer Guide
 * [[ Coding Standard ]]
