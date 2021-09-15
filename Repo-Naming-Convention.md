@@ -1,27 +1,31 @@
 Repo name is a simplified form of repo's url, and it should comply with below rules:
 
-* Assume we have a repo url, the most common one is like:
+* Assume we have a repo url such like:
 
-> https://github.com/~user/linux-user_work.git
+> https://github.com/~firstname.lastname/linux-os.linux.perf.perf_work-v5.13.0.git
 
 * Remove the git server prefix in url and only keep user and repo:
 
-> ~user/linux-user_work.git
+> ~firstname.lastname/linux-os.linux.perf.perf_work-v5.13.0.git
 
 * Remove any leading symbols and trailing '.git'
 
-> user/linux-user_work
+> firstname.lastname/linux-os.linux.perf.perf_work-v5.13.0
 
-* Change '/' and '_' to '-' to unify the word separator
+* Change '/' and '_' to '-'
 
-> user-linux-user-work
+> firstname.lastname-linux-os.linux.perf.perf-work-v5.13.0
+
+* Change '.' which are not in version number to '-'
+
+> firstname-lastname-linux-os-linux-perf-perf-work-v5.13.0
 
 * Remove keywords such like 'linux', 'kernel' and '0day'
 
-> user-user-work
+> firstname-lastname-os-perf-perf-work-v5.13.0
 
 * Remove duplicate words and keep only one of them
 
-> user-work
+> firstname-lastname-os-perf-work-v5.13.0
 
-The final format of repo name is 'user-work'
+The final format of repo name is 'firstname-lastname-os-perf-work-v5.13.0'
