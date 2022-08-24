@@ -9,6 +9,7 @@
 | notify_build_success_branch | we will send build result report for the branches matching the pattern to show build success or regression | `.*` |
 | owner | repo owner is used to judge the head commit for build complete reports or bind the patch from lkml to base tree|| Linus Torvalds <torvalds@linux-foundation.org> |
 | private_report_branch | only send kbuild reports to the mail_to address for private branches | `.*` |
+| git_am_branch | set base branch for applying patches to test if it's a maintainer's repo | for-next |
 | subsystems | extra information regarding related subsystems | |
 | test_old_branches | test branches that is long time ago | |
 | upstream | is this upstream | true or false |
