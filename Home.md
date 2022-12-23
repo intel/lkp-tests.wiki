@@ -3,14 +3,18 @@ Welcome to the lkp-tests wiki!
 # User Guide
 * [[ Repo Spec ]]
 * [[ LKP FAQ ]]
-* [[ Kunit manual ]]
+* [[ Kunit Manual ]]
 * [[ Repo Naming Convention ]]
 
 # Developer Guide
 * [[ Coding Standard ]]
 
 # Homepage
-https://01.org/lkp
+[0-Day CI](https://www.intel.com/content/www/us/en/developer/topic-technology/open/linux-kernel-performance/overview.html)
+
+# Reports
+[Build Reports](https://lore.kernel.org/oe-kbuild-all/)
+[Runtime Reports](https://lore.kernel.org/oe-lkp/)
 
 # Contact us
-lkp@lists.01.org
+lkp@intel.com
