@@ -16,5 +16,8 @@ Welcome to the lkp-tests wiki!
 * [Build Reports](https://lore.kernel.org/oe-kbuild-all/)
 * [Runtime Reports](https://lore.kernel.org/oe-lkp/)
 
+# Kernel Build Test Status - Daily Refresh
+* [[ Kernel Build Test Status ]]
+
 # Contact us
 lkp@intel.com
