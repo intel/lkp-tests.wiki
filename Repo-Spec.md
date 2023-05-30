@@ -1,6 +1,7 @@
 | Key | Description | Example |
 | ----------- | ----------- | ----------- |
-| branch_denylist | ignore these branches matching the pattern in build test, and we deny some branch names by default: `.*experimental.*`  `.*dont-build` | `.*wip.*` |
+| branch_denylist | ignore these branches matching the pattern in build test. Note: we deny some branch names by default: `.*experimental.*`  `.*dont-build` | `.*wip.*` |
+| branch_deny_runtime_test | ignore branches causing early crashes in vm, etc | `.*build-only.*` |
 | branch_allowlist | explicitly enable building for the branches matching the pattern, these branches in allow list will ignore the deny list. | `.*for-0day` |
 | randconfig_denylist | not test random configs for those matching the patterns | |
 | fetch_tags | need to fetch tags or not | true or false | |
